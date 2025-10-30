@@ -1,0 +1,312 @@
+*{
+    box-sizing: border-box;
+    direction: rtl;
+    padding: 0;
+    margin: 0;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    margin: 0;
+}
+
+li{
+    list-style: none;
+}
+
+@font-face {
+    font-family: "nassim-normal";
+    font-weight: normal;
+    src: url("./fonts/f/nassim-bold.eot") format("eot"), url("./fonts/f/nassim-normal.woff") format("woff"), url("./fonts/f/nassim-normal.ttf") format("truetype");
+  }
+  @font-face {
+    font-family: "nassim-bold";
+    font-weight: bold;
+    src: url("./fonts/f/nassim-bold.eot") format("eot"), url("./fonts/f/nassim-bold.woff") format("woff"), url("./fonts/f/nassim-bold.ttf") format("truetype");
+  }
+  @font-face {
+    font-family: "yekan-normal";
+    font-weight: normal;
+    src: url("./fonts/f/yekan-normal.eot") format("eot"), url("./fonts/f/yekan-normal.woff") format("woff"), url("./fonts/f/yekan-normal.eot") format("truetype");
+}
+
+body{
+    background-color: #05192C;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    background-color: #0A2745;
+    padding: 10px 20px;
+}
+
+.right-side-header{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-toggler{
+    border: none;
+}
+
+.nav-item{
+    padding-right: 14px;
+    transition: all 0.3s ease;
+}
+
+.nav-item:hover{
+    background-color: #05192C;
+}
+
+.nav-link{
+    color: #fff;
+    font-family: nassim-normal;
+}
+
+.nav-link:hover{
+    color:#fff;
+}
+
+.nav-link i{
+    padding-left: 10px;
+}
+
+.offcanvas.offcanvas-end{
+    width: 240px;
+    top: 76px;
+    background: #0A2745;
+}
+
+.searchbox{
+    position: relative;
+}
+
+.searchbox input{
+  padding: 10px 40px 10px 120px;
+  background-color: #05192C;
+  border: none;
+  outline: none;
+  color: #b5b5b5;
+  cursor: pointer;
+  font-family: nassim-normal;
+}
+
+.searchbox i{
+    position: absolute;
+    right: 10px;
+    color: #b5b5b5;
+    bottom: 13px;
+}
+
+.left-side-header{
+    width: 35%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vip{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    width: 70%;
+    cursor: pointer;
+}
+
+.vip::after{
+    content: '|';
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    color: #b5b5b5;
+    padding-right: 10px;
+}
+
+.vip-firstchild{
+    width: 20%;
+    padding-left: 10px;
+}
+
+.vip-secondchild{
+    width: 10%;
+    padding-left: 10px;
+}
+
+.profile{
+    color: #6ED070;
+    padding-left: 30px;
+    cursor: pointer;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+.profile i{
+    padding: 0 10px;
+    transition: all 0.2s ease;
+}
+
+.profile a{
+    text-decoration: none;
+    color: #6ED070;
+    margin-right: 10px;
+    font-family: nassim-normal;
+}
+
+.profile:hover{
+    color: #fff;
+    background: #6ED070;
+}
+
+.profile:hover a{
+    color: #fff;
+}
+
+.main-body{
+    width: 1200px;
+    margin-top: 120px;
+    border-radius: 10px;
+    background: #0A2745;
+    padding: 0 10px;
+}
+
+.main-title{
+    padding: 10px 10px 0 0;
+}
+
+.main-title a{
+    color: #fff;
+    font-family: nassim-normal;
+}
+
+.arrow{
+    display: flex;
+    align-items: center;
+}
+
+.arrow i{
+    color: #fff;
+}
+
+.table-leages ul {
+    overflow: hidden;
+    overflow-x: scroll;
+    scrollbar-width: none;
+   border-bottom: 1px solid #00345e;
+}
+
+.table-leages ul li{
+    padding: 15px 12px;
+    transition: all 0.2s ease-in-out;
+}
+
+.table-leages ul li:hover{
+    box-shadow: inset 0 -2px 0 #6ED070;
+}
+
+.table-leages ul li a{
+    white-space: nowrap;
+    font-size: 14px;
+    font-family: nassim-normal;
+    color: #9daebd;
+}
+
+.table-header{
+    display: flex;
+    gap: 10px;
+    background: #05192C;
+    padding: 10px;
+    margin: 0 15px;
+    border-radius: 10px;
+}
+
+.table-header span{
+    color: #9daebd;
+    font-family: nassim-normal;
+    font-size: 14px;
+    padding: 8px;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.table-header span:hover{
+    background-color: #6ED070;
+    color: #fff;
+}
+
+.table-update{
+    color: #9daebd;
+    font-family: nassim-normall;
+    font-size: 12px;
+    padding-right: 10px;
+}
+
+.team-table{
+    margin: 20px 10px;
+    border: 1px solid #00345e;
+    border-radius: 5px;
+}
+
+.table-line{
+    border-top: 1px solid #00345e;
+}
+
+.teams ul li{
+    color: #9daebd;
+    margin: 0;
+}
+
+.teams-name span , .teams-detail ul li{
+    color: #9daebd;
+    font-size: 14px;
+    font-family: nassim-normal;
+}
+
+.teams-name span{
+    padding:0 10px;
+}
+
+.teams-detail ul li{
+    padding: 0 24px;
+}
+
+.teams ul{
+    padding: 0 15px !important;
+}
+
+.teams ul li{
+    padding: 0 5px;
+    cursor: pointer;
+}
+
+.teams ul li span{
+    font-family: nassim-normal;
+}
+
+.team-detail ul{
+    display: flex;
+    padding: 13px 0 !important;
+    margin: 0 !important;
+}
+
+.team-detail ul li{
+    padding: 0 24px;
+    color: #9daebd;
+    width: 74px;
+    white-space: nowrap;
+    text-align: center;
+    cursor: pointer;
+} 
+
+.team-detail ul li span{
+    font-family: nassim-normal;
+}
